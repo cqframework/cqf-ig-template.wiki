@@ -6,6 +6,7 @@ As mentioned above, resource files should be placed in resource-type-specific su
 
 The following files and directories are required:
 
+```
 /ig.ini
 /input/ignoreWarnings.txt
 /input/myigname.xml
@@ -14,6 +15,7 @@ The following files and directories are required:
 /input/resources
 /input/resources/<resourcetypename>
 /input/pagecontent
+```
 
 
 
